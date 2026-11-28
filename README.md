@@ -35,6 +35,7 @@ I love turning math into working systems, and most of my time goes into **machin
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**AutoSAMUS UDA**](https://github.com/eve123xy/autosamus-uda) | Unsupervised domain adaptation for breast ultrasound segmentation, using SAM based pseudo labels, Fourier domain adaptation and a mean teacher. | PyTorch, SAM |
 | [**LLM Batch Size Results**](https://github.com/eve123xy/llm-batch-size-results) | Latency experiments for Llama 3.1 8B AWQ on one H100 across six concurrent batch sizes, with a fitted empirical model. [Live report](https://eve123xy.github.io/llm-batch-size-results/) | Python, vLLM, Slurm |
 | [**Model Size Ladder**](https://github.com/eve123xy/model-size-ladder) | How decode latency and GPU power scale with context position across Llama models from 1B to 70B. [Live report](https://eve123xy.github.io/model-size-ladder/) | vLLM, H100 |
 | [**Output Length Probe**](https://github.com/eve123xy/output-length-probe) | A 100 run sweep showing a universal inter token latency curve for Llama 3.3 70B. [Live report](https://eve123xy.github.io/output-length-probe/) | vLLM, H100 |
