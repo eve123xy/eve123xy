@@ -1,5 +1,3 @@
-<h1 align="center">Hi, I'm Eve Li 👋</h1>
-
 <p align="center">
   <b>Mathematics @ NYU</b> · Computer Science minor · Machine Learning & Data Science
 </p>
