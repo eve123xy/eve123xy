@@ -33,6 +33,7 @@ I love turning math into working systems, and most of my time goes into **machin
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**Rolling Shutter Self Unrolling**](https://github.com/eve123xy/rs-self-unrolling) | Training free rolling shutter correction for 3D foundation models (VGGT, Pi3, DA3) using their own pose estimates. Submitted to Image and Vision Computing. | PyTorch, 3D Vision |
 | [**AutoSAMUS UDA**](https://github.com/eve123xy/autosamus-uda) | Unsupervised domain adaptation for breast ultrasound segmentation, using SAM based pseudo labels, Fourier domain adaptation and a mean teacher. | PyTorch, SAM |
 | [**LLM Batch Size Results**](https://github.com/eve123xy/llm-batch-size-results) | Latency experiments for Llama 3.1 8B AWQ on one H100 across six concurrent batch sizes, with a fitted empirical model. [Live report](https://eve123xy.github.io/llm-batch-size-results/) | Python, vLLM, Slurm |
 | [**Model Size Ladder**](https://github.com/eve123xy/model-size-ladder) | How decode latency and GPU power scale with context position across Llama models from 1B to 70B. [Live report](https://eve123xy.github.io/model-size-ladder/) | vLLM, H100 |
